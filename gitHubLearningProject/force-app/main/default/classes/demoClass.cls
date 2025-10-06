@@ -7,7 +7,7 @@ public with sharing class demoClass {
         system.debug('Hello World');
     }
 
-    public Integer calulateSumofTwoNumbers(Integer a, Integer b) {
-        return a+b;
+    public Integer calulateSumofThreeNumbers(Integer a, Integer b, Integer c) {
+        return a+b+c;
     }
 }
